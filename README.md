@@ -1,70 +1,126 @@
-# Getting Started with Create React App
+# Role-Based Task Management Application (React)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A simple role-based task management system built using React where:
 
-## Available Scripts
+Admins can create, assign, and reassign tasks using drag-and-drop
 
-In the project directory, you can run:
+Users can view only their assigned tasks and mark them as completed
 
-### `npm start`
+All data is stored in browser localStorage (no backend)
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Features
+### Admin
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Login as Admin
 
-### `npm test`
+Create new tasks
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Assign tasks to users
 
-### `npm run build`
+Reassign tasks using drag-and-drop
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+View all tasks
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### User
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Login as User
 
-### `npm run eject`
+View assigned tasks
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Mark tasks as Completed
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Task status persists after refresh
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## Tech Stack
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+React (v18+)
 
-## Learn More
+React Hooks & Context API
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+react-dnd & react-dnd-html5-backend
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+UUID
 
-### Code Splitting
+Browser localStorage
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## Project Setup
+1️⃣ Clone or Download the Project
+git clone <https://github.com/Shibili8/React-Task-Management.git>
+cd react-task-management
 
-### Analyzing the Bundle Size
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+OR unzip the project folder.
 
-### Making a Progressive Web App
+2️⃣ Install Dependencies
+npm install
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+3️⃣ Start the Development Server
+npm start
 
-### Advanced Configuration
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+### The application will run at:
 
-### Deployment
+http://localhost:3000
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+### Default Login Credentials
+#### Admin Login
+Username: admin,
+Password: admin123
 
-### `npm run build` fails to minify
+#### User Login
+Username: user1,
+Password: user123
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Username: user2,
+Password: user123
+
+## Data Persistence
+
+Tasks and users are stored in browser localStorage
+
+Data persists across page refresh
+
+Clearing browser storage will reset the app
+
+## Folder Structure
+
+
+    src/
+    ├── components/
+       ├── AdminDashboard.js       
+       ├── LoginForm.js
+       ├── TaskForm.js
+       ├── TaskList.js
+       ├── UserDashboard.js
+    ├── contexts/
+       └── AuthContext.js
+
+    ├── utils/
+       └── storage.js
+    ├── App.css
+    ├── App.js
+    ├── index.js
+    
+
+## Functional Flow
+
+User logs in as Admin or User
+
+Role-based dashboard is displayed
+
+Admin creates & assigns tasks
+
+Tasks can be reassigned using drag-and-drop
+
+Users complete assigned tasks
+
+All changes persist in localStorage
+
+
+## Notes
+
+No backend or API is used
+
+Internet is required only for installing dependencies
+
+Built for learning React state management, role-based UI, and drag-and-drop
