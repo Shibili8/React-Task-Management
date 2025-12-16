@@ -45,6 +45,7 @@ Browser localStorage
 
 ## Project Setup
 1️⃣ Clone or Download the Project
+
 git clone <https://github.com/Shibili8/React-Task-Management.git>
 cd react-task-management
 
